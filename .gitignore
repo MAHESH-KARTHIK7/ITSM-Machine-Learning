@@ -218,6 +218,26 @@ tempCodeRunnerFile.py
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+# Confidential datasets
+*.csv
+*.xlsx
+
+# Client project documents
+*.pdf
+
+# Saved machine learning models
+*.joblib
+*.pkl
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Database credentials
+.env
+
+# Virtual environments
+venv/
+.venv/
 
 # Streamlit
 .streamlit/secrets.toml
